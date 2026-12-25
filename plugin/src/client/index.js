@@ -76,7 +76,7 @@ function FishDock() {
   return h('button', {
     type: 'button', 'data-dsh-yushe': 'dock', onClick: () => gameStore.set(true),
     title: `${f.name}（${f.rarity} · ${f.personality}）${wsLine(f) ? `在${wsLine(f)}里替你干活` : '正在替你干活'}，点我去鱼社看她`,
-    style: { display: 'inline-flex', alignItems: 'center', gap: 6, margin: '0 0 6px', padding: '2px 10px 2px 3px', borderRadius: 999, border: '1px solid var(--dsw-alias-border-default, #ddd)', background: 'var(--dsw-alias-bg-default, #fff)', cursor: 'pointer', fontSize: 12, color: 'var(--dsw-alias-text-default, inherit)' },
+    style: { display: 'inline-flex', alignItems: 'center', gap: 6, margin: 0, padding: '0 10px 0 3px', borderRadius: 999, border: '1px solid var(--dsw-alias-border-default, #ddd)', background: 'var(--dsw-alias-bg-default, #fff)', cursor: 'pointer', fontSize: 12, color: 'var(--dsw-alias-text-default, inherit)' },
   },
     h('img', { src: `/api/dsh-yushe/game/assets/head-${f.proto}.webp`, alt: '', style: { width: 20, height: 20, borderRadius: '50%', objectFit: 'cover' } }),
     h('b', { style: { fontWeight: 600 } }, f.name),
